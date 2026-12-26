@@ -1,0 +1,4 @@
+/fixtures/*.jsonl text eol=lf
+/fixtures/*.csv text eol=lf
+/expected/timeline.json text eol=lf
+/expected/timeline.md text eol=lf
