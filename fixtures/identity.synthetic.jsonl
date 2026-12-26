@@ -1,0 +1,2 @@
+{"synthetic":true,"timestamp":"2025-02-03T15:14:21.900+01:00","host":"acct-ws07.lab.example","event_type":"interactive_logon","session_guid":"405c4b28-ade6-4a3f-9023-4647ee222d13","account":"LAB\\finance-ops","sensor_record_id":10951}
+{"synthetic":true,"timestamp":"2025-02-03T14:14:27Z","host":"acct-ws07.lab.example","event_type":"account_label_observed","display_name":"<img alt='untrusted'> [label](https://untrusted.example/)\n```","sensor_record_id":10952}

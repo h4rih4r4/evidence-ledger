@@ -1,0 +1,6 @@
+timestamp,host,event_type,process_guid,session_guid,destination,notes,synthetic
+2025-02-03T14:14:22.170Z,acct-ws07.lab.example,dns_query,2f31eacb-4193-4fd3-b663-65127a250701,,updates.lab.example,"Enriched by endpoint sensor,
+query observed on local resolver",true
+2025-02-03T14:14:23.250Z,acct-ws09.lab.example,dns_query,2f31eacb-4193-4fd3-b663-65127a250701,,updates.lab.example,Same identifier on a different host,true
+2025-02-30T14:14:25Z,acct-ws07.lab.example,network_status,,,,Invalid date in export,true
+2025-02-03T14:14:26Z,acct-ws07.lab.example

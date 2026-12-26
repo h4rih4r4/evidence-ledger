@@ -1,0 +1,5 @@
+{"synthetic":true,"timestamp":"2025-02-03T09:14:22.170-05:00","host":"acct-ws07.lab.example","event_type":"process_start","process_guid":"2f31eacb-4193-4fd3-b663-65127a250701","session_guid":"405c4b28-ade6-4a3f-9023-4647ee222d13","image":"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe","sensor_record_id":68104}
+{"synthetic":true,"timestamp":"2025-02-03T14:14:24.011Z","host":"acct-ws07.lab.example","event_type":"file_create","process_guid":"2f31eacb-4193-4fd3-b663-65127a250701","path":"C:\\Users\\analyst\\AppData\\Local\\Temp\\inventory.csv","sensor_record_id":68105}
+{"synthetic":true,"timestamp":"2025-02-03T09:14:25","host":"acct-ws07.lab.example","event_type":"sensor_diagnostic","message":"Exporter omitted timezone","sensor_record_id":68106}
+{"synthetic":true,"timestamp":"2025-02-03T14:14:26Z","host":"acct-ws07.lab.example","event_type":
+{"synthetic":true,"host":"acct-ws07.lab.example","event_type":"sensor_status","message":"Buffered event lacked timestamp","sensor_record_id":68108}
