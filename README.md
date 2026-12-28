@@ -2,8 +2,6 @@
 
 Evidence Ledger is an offline SOC and DFIR command-line tool for turning exported event records into an auditable timeline. Every event has a physical source location, its original timestamp and values, and the SHA-256 digest of the supplied file in its source entry. Two reports carry the same evidence in machine-readable JSON and reviewable Markdown.
 
-The [documentation index](docs/README.md) links to the engineering guide, beginner walkthrough, and interview preparation.
-
 ## Why this project
 
 The portfolio already covers SOC automation, Linux XDR, Sigma rule testing, and AI-agent monitoring. An evidence ledger adds an investigation workflow that an analyst can independently audit. Its strongest demonstration is reconciling several exports while keeping timestamp gaps, ambiguous ordering, and rejected input visible. A hash identifies the bytes reviewed. It cannot establish who collected them or whether the export is complete.
